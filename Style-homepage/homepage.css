@@ -8,7 +8,27 @@ body{
         color: rgb(0, 0, 0);
 }
 
-.titulo{
+nav{
+    background-color: aqua;
+    display: flex;
+    justify-content: space-around;
+}
+
+.hotbar{
+    display: flex;
+    align-items: center;
+    
+}
+
+.img{    
+    font: inherit;
+    vertical-align: baseline;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+
+/*titulo{
    position: absolute;
    top: 45px;
    left: 100px;
@@ -16,9 +36,9 @@ body{
     font-size: 15px;
     font-family: Arial, sans-serif;
     display: flex;
-    gap: 15px;/* gap faz o espaçamento entre os elementos */
+    gap: 15px; /* gap faz o espaçamento entre os elementos 
 }
-.login{
+/*.login{
     position: absolute;
     top: 45px;
     right: 85px;
@@ -28,8 +48,3 @@ body{
     text-decoration: none;
 }
 
-.img{
-    width: 80px;
-    height: 80px;
-    border-radius: 50%;
-}
