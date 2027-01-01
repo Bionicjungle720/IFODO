@@ -3,48 +3,46 @@
     padding: 0;
 }
 
-body{
-    background-color: rgb(54, 54, 54);
-        color: rgb(0, 0, 0);
+a{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
 nav{
-    background-color: aqua;
+    background-color: rgb(255, 255, 255);
     display: flex;
     justify-content: space-around;
+    height: 8vh;
+    align-items: center;
 }
 
 .hotbar{
+    list-style: none;
     display: flex;
+    letter-spacing: 2px;
     align-items: center;
-    
 }
 
-.img{    
-    font: inherit;
-    vertical-align: baseline;
-    width: 30px;
-    height: 30px;
+.hotbar li{
+    margin-left: 10px;
+
+}
+
+.img{
+    position: static;
+    margin-left:inherit;
+    margin-left: 5px;
+    display: flex;
+    width: 50px;
+    height: 50px;
     border-radius: 50%;
 }
 
-/*titulo{
-   position: absolute;
-   top: 45px;
-   left: 100px;
-    color: rgb(223, 218, 218);
+.login{
+    position: static;
+    margin-right:inherit;
+    margin-right: 5px;
     font-size: 15px;
-    font-family: Arial, sans-serif;
-    display: flex;
-    gap: 15px; /* gap faz o espaçamento entre os elementos 
-}
-/*.login{
-    position: absolute;
-    top: 45px;
-    right: 85px;
-    color: rgb(255, 255, 255);
-    font-size: 15px;
-    font-family: Arial, sans-serif;
-    text-decoration: none;
 }
 
