@@ -1,7 +1,7 @@
 
 body{
-    background-color: rgb(154, 42, 42);
-    border: 8px solid rgb(255, 255, 255); border-radius: 5%;
+    background-color: rgb(255, 255, 255);
+    border: 8px solid rgb(188, 188, 188); border-radius: 5%;
     item1{
         color: rgb(0, 0, 0);  
     }
@@ -22,7 +22,7 @@ body{
     position: absolute;
     top: 45px;
     right: 85px;
-    color: rgb(169, 42, 42);
+    color: rgb(202, 202, 202);
     font-size: 15px;
     family: Arial, sans-serif;
     text-decoration: none;
@@ -32,4 +32,12 @@ body{
     width: 80px;
     height: 80px;
     border-radius: 50%;
+}
+.botao{ 
+    position: absolute;
+    top:150px;
+    width: 30px;
+    height: 30px;
+    left: 50px;
+    color: rgb(111, 45, 45);
 }
