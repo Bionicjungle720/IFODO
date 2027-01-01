@@ -15,7 +15,6 @@ body{
     font-family: Arial, sans-serif;
     display: flex;
     gap: 15px;/* gap faz o espaçamento entre os elementos */
-    text-decoration: none;
 }
 .login{
     position: absolute;
